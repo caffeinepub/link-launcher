@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix logo image to match user-provided Sandvik asset",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Replace the current logo image asset with the exact user-provided Sandvik logo (horizontal lockup with globe icon and 'SANDVIK' wordmark) and update frontend/src/App.tsx to reference the correct image file for both header logo and background watermark",
+      "acceptanceCriteria": [
+        "The logo displayed in the app header exactly matches the user-provided Sandvik logo (horizontal lockup: globe icon + 'SANDVIK' wordmark).",
+        "The background watermark also uses the same corrected logo image.",
+        "No previous or incorrect logo image is referenced anywhere in the frontend."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the logo image import and all references to use the correct Sandvik horizontal lockup logo. Replace the current logo source in both the header <img> element and the background watermark <img> element to reference frontend/public/assets/generated/sandvik-logo-horizontal.dim_512x128.png. Ensure no previous logo paths remain in the file."
+        }
+      ]
+    }
+  ]
+}

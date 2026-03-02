@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-the-current-logo-image-asset-used-in-the-app-with-the-exact-user-provided-sandvik-logo-the-correct-image-should-be-regenerated-restored-to-match-the-original-uploaded-file-horizontal-lockup-with-globe-icon-and-sandvik-wordmark-update-frontend-src-app-tsx-to-reference-the-correct-image-file-for-both-the-header-logo-and-the-background-watermark",
+      "featureTitle": "Replace the current logo image asset used in the app with the exact user-provided Sandvik logo. The correct image should be regenerated/restored to match the original uploaded file (horizontal lockup with globe icon and 'SANDVIK' wordmark). Update frontend/src/App.tsx to reference the correct image file for both the header logo and the background watermark.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

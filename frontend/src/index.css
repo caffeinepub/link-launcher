@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* App-specific tokens (light mode) */
+    --app-bg: 0.14 0.02 240;
+    --app-card: 0.20 0.025 240;
+    --app-card-hover: 0.24 0.025 240;
+    --app-modal: 0.18 0.022 240;
+    --app-input: 0.22 0.02 240;
+    --app-border: 0.30 0.02 240;
+    --app-title: 0.97 0.01 240;
+    --app-subtitle: 0.65 0.02 240;
+
+    /* Accent colors */
+    --accent-teal: 0.72 0.18 185;
+    --accent-amber: 0.78 0.18 65;
+
+    /* Shadcn tokens mapped to dark palette */
+    --background: 0.14 0.02 240;
+    --foreground: 0.97 0.01 240;
+    --card: 0.20 0.025 240;
+    --card-foreground: 0.97 0.01 240;
+    --popover: 0.18 0.022 240;
+    --popover-foreground: 0.97 0.01 240;
+    --primary: 0.72 0.18 185;
+    --primary-foreground: 0.10 0.01 240;
+    --secondary: 0.24 0.025 240;
+    --secondary-foreground: 0.97 0.01 240;
+    --muted: 0.24 0.025 240;
+    --muted-foreground: 0.65 0.02 240;
+    --accent: 0.78 0.18 65;
+    --accent-foreground: 0.10 0.01 240;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.97 0.01 240;
+    --border: 0.30 0.02 240;
+    --input: 0.30 0.02 240;
+    --ring: 0.72 0.18 185;
+    --chart-1: 0.72 0.18 185;
+    --chart-2: 0.78 0.18 65;
+    --chart-3: 0.65 0.20 300;
+    --chart-4: 0.68 0.22 25;
+    --chart-5: 0.70 0.18 145;
+    --sidebar: 0.18 0.022 240;
+    --sidebar-foreground: 0.97 0.01 240;
+    --sidebar-primary: 0.72 0.18 185;
+    --sidebar-primary-foreground: 0.10 0.01 240;
+    --sidebar-accent: 0.24 0.025 240;
+    --sidebar-accent-foreground: 0.97 0.01 240;
+    --sidebar-border: 0.30 0.02 240;
+    --sidebar-ring: 0.72 0.18 185;
+  }
+
+  /* Dark mode uses same tokens (app is dark-first) */
+  .dark {
+    --background: 0.14 0.02 240;
+    --foreground: 0.97 0.01 240;
+    --card: 0.20 0.025 240;
+    --card-foreground: 0.97 0.01 240;
+    --popover: 0.18 0.022 240;
+    --popover-foreground: 0.97 0.01 240;
+    --primary: 0.72 0.18 185;
+    --primary-foreground: 0.10 0.01 240;
+    --secondary: 0.24 0.025 240;
+    --secondary-foreground: 0.97 0.01 240;
+    --muted: 0.24 0.025 240;
+    --muted-foreground: 0.65 0.02 240;
+    --accent: 0.78 0.18 65;
+    --accent-foreground: 0.10 0.01 240;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.97 0.01 240;
+    --border: 0.30 0.02 240;
+    --input: 0.30 0.02 240;
+    --ring: 0.72 0.18 185;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

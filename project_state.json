@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "A simple mobile web app (Sandvik RDM) with 4-6 clickable boxes, each storing a custom URL. Tapping a box opens the link in the device's default browser. The app name is 'Sandvik RDM', links persist via backend, and a user-provided logo will be added to the header and as a watermark.",
+  "architectural_notes": [
+    "Mobile app targeting Android/iOS; uses system intent/URL scheme to open links in the device browser"
+  ],
+  "known_issues": [
+    "Logo image displayed in app does not match the user-provided Sandvik logo asset"
+  ],
+  "isFixRequest": true,
+  "imageRequirements": "## Required Images\n- Sandvik horizontal lockup logo: globe icon on the left, 'SANDVIK' wordmark in bold sans-serif to the right, on a transparent background (sandvik-logo-horizontal.dim_512x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-display-a-grid-of-6-clickable-boxes-on-the-home-screen-each-box-shows-either-a-user-assigned-label-and-url-or-a-placeholder-e-g-add-link-if-no-link-has-been-set-yet",
+      "title": "Display a grid of 6 clickable boxes on the home screen. Each box shows either a user-assigned label and URL, or a placeholder (e.g., '+ Add Link') if no link has been set yet.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-allow-the-user-to-add-or-edit-a-url-and-optional-label-for-each-box-tapping-an-empty-box-or-an-edit-icon-opens-a-modal-form-where-the-user-can-input-the-url-and-a-display-label-then-save-it",
+      "title": "Allow the user to add or edit a URL (and optional label) for each box. Tapping an empty box or an edit icon opens a modal/form where the user can input the URL and a display label, then save it.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-a-user-taps-a-box-that-has-a-saved-url-the-app-opens-that-url-in-the-device-s-default-browser-using-a-standard-anchor-tag-with-target-blank-so-the-device-os-routes-it-to-whichever-browser-is-installed-chrome-safari-firefox-etc",
+      "title": "When a user taps a box that has a saved URL, the app opens that URL in the device's default browser using a standard anchor tag with target='_blank', so the device OS routes it to whichever browser is installed (Chrome, Safari, Firefox, etc.).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-clean-modern-visual-theme-bold-card-style-boxes-with-subtle-shadows-rounded-corners-vibrant-accent-colors-e-g-teal-amber-palette-and-a-minimal-dark-or-light-background-typography-should-be-clear-and-legible-on-mobile-screens-the-layout-should-be-touch-friendly-with-generously-sized-tap-targets",
+      "title": "Apply a clean, modern visual theme: bold card-style boxes with subtle shadows, rounded corners, vibrant accent colors (e.g., teal/amber palette), and a minimal dark or light background. Typography should be clear and legible on mobile screens. The layout should be touch-friendly with generously sized tap targets.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-app-s-display-name-from-link-launcher-to-sandvik-rdm-in-all-user-facing-locations-the-html-page-title-in-frontend-index-html-the-header-title-text-in-frontend-src-app-tsx-and-any-other-visible-references-to-link-launcher-in-the-frontend",
+      "title": "Update the app's display name from 'Link Launcher' to 'Sandvik RDM' in all user-facing locations: the HTML page title in frontend/index.html, the header title text in frontend/src/App.tsx, and any other visible references to 'Link Launcher' in the frontend.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-sandvik-logo-image-sandvik-logo-dim-256x256-png-in-the-app-header-positioned-to-the-left-of-the-sandvik-rdm-title-text-the-logo-should-be-sized-appropriately-for-a-mobile-header-approximately-32-40px-height-and-maintain-its-aspect-ratio",
+      "title": "Display the Sandvik logo image (sandvik-logo.dim_256x256.png) in the app header, positioned to the left of the 'Sandvik RDM' title text. The logo should be sized appropriately for a mobile header (approximately 32–40px height) and maintain its aspect ratio.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-sandvik-logo-image-sandvik-logo-dim-256x256-png-as-a-semi-transparent-watermark-in-the-background-of-the-main-app-content-area-the-watermark-should-be-centered-large-e-g-200-300px-low-opacity-10-15-and-non-interactive-so-it-does-not-block-any-tap-targets",
+      "title": "Render the Sandvik logo image (sandvik-logo.dim_256x256.png) as a semi-transparent watermark in the background of the main app content area. The watermark should be centered, large (e.g., 200–300px), low opacity (10–15%), and non-interactive so it does not block any tap targets.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-existing-sandvik-logo-dim-256x256-png-asset-with-the-newly-uploaded-sandvik-logo-horizontal-lockup-globe-icon-sandvik-wordmark-on-a-light-transparent-background-update-all-references-in-frontend-src-app-tsx-so-both-the-header-logo-and-the-background-watermark-use-the-new-image-file",
+      "title": "Replace the existing sandvik-logo.dim_256x256.png asset with the newly uploaded Sandvik logo (horizontal lockup: globe icon + 'SANDVIK' wordmark on a light/transparent background). Update all references in frontend/src/App.tsx so both the header logo and the background watermark use the new image file.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-logo-image-asset-used-in-the-app-with-the-exact-user-provided-sandvik-logo-the-correct-image-should-be-regenerated-restored-to-match-the-original-uploaded-file-horizontal-lockup-with-globe-icon-and-sandvik-wordmark-update-frontend-src-app-tsx-to-reference-the-correct-image-file-for-both-the-header-logo-and-the-background-watermark",
+      "title": "Replace the current logo image asset used in the app with the exact user-provided Sandvik logo. The correct image should be regenerated/restored to match the original uploaded file (horizontal lockup with globe icon and 'SANDVIK' wordmark). Update frontend/src/App.tsx to reference the correct image file for both the header logo and the background watermark.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display 4-6 clickable boxes on the home screen",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Allow user to add/edit a URL for each box",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "On box tap, open the stored URL in the device's installed browser",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Persist each box's URL and label in the backend Motoko actor so data survives page refreshes. The actor should expose methods to read all boxes, and to update a specific box by index.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add user-provided logo image near the 'Sandvik RDM' title in the header and as a watermark in the app background.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Link Launcher",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

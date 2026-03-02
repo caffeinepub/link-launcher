@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Motoko actor that stores an array of 9 link objects (displayLabel, url) and exposes `updateLink` (by index) and `getLinks` query methods.",
+  "feature_evidence.json": "Feature evidence report mapping a Sandvik logo replacement feature to the file `frontend/src/App.tsx` with high confidence.",
+  "frontend-file-summaries.txt": "JSON document containing one-line summaries of each frontend source file for build planning reference.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for light and dark color themes used throughout the app.",
+  "frontend/index.html": "Minimal HTML entry point that sets the page title to 'Sandvik RDM' and mounts the React app via `src/main.tsx`.",
+  "frontend/src/App.tsx": "Root React component rendering the app shell with a Sandvik logo header, a semi-transparent watermark, the LinkGrid, a branded footer, and a toast notifier.",
+  "frontend/src/components/EditLinkModal.tsx": "Dialog modal component for adding or editing a link slot, with URL validation, save/clear actions, and loading state via the `useUpdateLink` mutation hook.",
+  "frontend/src/components/LinkBox.tsx": "Card component that renders either a gradient-styled clickable link or a dashed 'Add Link' placeholder, with an edit button overlay on hover.",
+  "frontend/src/components/LinkGrid.tsx": "Grid component that fetches links from the backend, renders 6 LinkBox slots with loading/error states, and manages the EditLinkModal open state.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an authenticated or anonymous ICP backend actor using React Query, invalidating dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication on the ICP platform, managing login/logout state, AuthClient creation, and identity persistence across page reloads.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching links (`useGetLinks`) and updating a link (`useUpdateLink`) via the backend actor, with cache invalidation on mutation success.",
+  "frontend/src/index.css": "Global stylesheet that imports Google Fonts, sets up Tailwind directives, and defines OKLCH-based CSS custom properties for the app's dark-first design token system.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app with `QueryClientProvider` and `InternetIdentityProvider` wrapping the root `App` component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration that maps OKLCH CSS variables to semantic color tokens, extends typography/radius/shadow/animation settings, and registers typography, container-queries, and animate plugins.",
+  "project_state.json": "Tracks the current project state (version 11) for the Sandvik RDM mobile web app, listing implemented features, known issues (logo mismatch), and image/architectural requirements."
+}

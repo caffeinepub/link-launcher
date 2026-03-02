@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Root app component displaying the Sandvik horizontal lockup logo (512x128) in the header next to the \"Sandvik RDM\" title, a semi-transparent watermark of the same logo centered in the main content area, the LinkGrid, and a branded footer.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all links (`useGetLinks`) and updating a link by index (`useUpdateLink`), with automatic cache invalidation on mutation success.",
+  "frontend/src/components/LinkGrid.tsx": "Grid layout component that renders 6 LinkBox slots from backend data, manages the editing index state, and conditionally renders the EditLinkModal.",
+  "frontend/src/components/LinkBox.tsx": "Individual link slot card that renders either a gradient-filled clickable anchor (for saved links) or a dashed \"Add Link\" placeholder button, with an edit button overlay on hover.",
+  "frontend/src/components/EditLinkModal.tsx": "Dialog modal for adding or editing a link slot, with URL (required) and display label (optional) fields, validation, save/clear/cancel actions, and inline loading state.",
+  "frontend/src/index.css": "Global styles with a dark-first OKLCH color system, custom app-specific semantic tokens (teal/amber accents, dark navy background), and Google Fonts import for Inter and Sora.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Inter/Sora), app-specific semantic color tokens mapped to OKLCH CSS variables, and additional border-radius/shadow utilities.",
+  "frontend/index.html": "HTML entry point with the browser tab title updated to \"Sandvik RDM\"."
+}
